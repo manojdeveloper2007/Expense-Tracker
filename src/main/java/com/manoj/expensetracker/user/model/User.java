@@ -27,7 +27,7 @@ public class User {
 
     @Column(name = "age",nullable = false)
     @Min(value = 18,message = "Age must be greater than 18")
-    private int age;
+    private Integer age;
 
     @Column(name = "email" , nullable = false , unique = true,length = 100)
     @Email

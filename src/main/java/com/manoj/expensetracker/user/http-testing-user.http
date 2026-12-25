@@ -30,3 +30,25 @@ Content-Type: application/json
   "phoneNumber" : "+918329112119"
 }
 
+### Get Users
+GET localhost:8080/user
+Accept: application/json
+
+
+### Get user by id
+GET localhost:8080/user/100
+Accept: application/json
+
+### Delete by user id
+DELETE localhost:8080/user/101
+
+### Update
+PUT localhost:8080/user/100
+Content-Type: application/json
+
+{
+  "name": "Manoj Kumar",
+  "age": 25,
+  "email": "manoj2007@gmail.com",
+  "phoneNumber": "+919234324844"
+}
