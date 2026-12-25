@@ -1,0 +1,32 @@
+
+### For create multiple user
+POST localhost:8080/user/create/all
+Content-Type: application/json
+
+[
+    {
+      "name": "Manoj",
+      "age": 19,
+      "email": "manoj@gmail.com",
+      "phoneNumber" : "+919666226719"
+    },
+  {
+    "name": "Sanjay",
+    "age": 19,
+    "email": "sanjay@gmail.com",
+    "phoneNumber" : "+9194654226719"
+  }
+]
+
+
+### For create single user
+POST localhost:8080/user/create
+Content-Type: application/json
+
+{
+  "name": "Anvar",
+  "age": 22,
+  "email": "anvar@gmail.com",
+  "phoneNumber" : "+918329112119"
+}
+
